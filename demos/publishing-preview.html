@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publishing preview exercise</title>
+  <style>
+    :root { color-scheme: light; font: 1rem/1.55 system-ui, sans-serif; color: #272629; background: #f5f1eb; }
+    main { width: min(48rem, 100% - 2rem); margin: 2rem auto; }
+    form, article { background: white; border: 1px solid #d7cabd; padding: 1rem; margin: 1rem 0; }
+    label { display: block; font-weight: 600; }
+    input, textarea { box-sizing: border-box; width: 100%; padding: .45rem; margin: .2rem 0 .8rem; font: inherit; }
+    textarea { min-height: 5rem; }
+    button { font: inherit; padding: .35rem .75rem; cursor: pointer; }
+    :focus-visible { outline: 3px solid #823e26; outline-offset: 3px; }
+    #preview-body { white-space: pre-wrap; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Publishing preview exercise</h1>
+    <p>Review a sample announcement before handing it to an editor. Draft text stays on this page until you reload.</p>
+    <form id="draft">
+      <label for="title">Headline</label>
+      <input id="title" maxlength="100" value="The Saturday repair table returns" required>
+      <label for="body">Announcement</label>
+      <textarea id="body" maxlength="1000" required>Bring one small item to the community workshop. Doors open at ten.</textarea>
+      <button type="submit">Update preview</button>
+    </form>
+    <article aria-labelledby="preview-title">
+      <h2 id="preview-title"></h2>
+      <p id="preview-body"></p>
+    </article>
+    <p id="notice" role="status"></p>
+  </main>
+  <script>
+    const byId = (name) => document.getElementById(name);
+    function preview() {
+      byId('preview-title').textContent = byId('title').value;
+      byId('preview-body').textContent = byId('body').value;
+    }
+    byId('draft').addEventListener('submit', (event) => {
+      event.preventDefault();
+      preview();
+      byId('notice').textContent = 'Local preview updated.';
+    });
+    preview();
+  </script>
+</body>
+</html>
