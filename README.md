@@ -16,10 +16,10 @@ small projects anyone can run.
 
 ## Projects to try
 
-- [Stockroom Check](https://github.com/sickmadgg/tire-ops-toolkit) reconciles receiving
+- [Stockroom Check](https://github.com/iftyazad/tire-ops-toolkit) reconciles receiving
   reports, compares inventory snapshots and audits supplier quotes.
-- [RescueGrid](https://github.com/sickmadgg/rescuegrid) explores route selection in a fictional flood map.
-- [Sickmad Studio Toolkit](https://github.com/sickmadgg/sickmad-studio-toolkit) checks frame-based caption cues.
-- [BSCDF intake practice](https://github.com/sickmadgg/bscdf-demo) walks a fictional case through a bilingual handoff.
+- [RescueGrid](https://github.com/iftyazad/rescuegrid) explores route selection in a fictional flood map.
+- [Sickmad Studio Toolkit](https://github.com/iftyazad/sickmad-studio-toolkit) checks frame-based caption cues.
+- [BSCDF intake practice](https://github.com/iftyazad/bscdf-demo) walks a fictional case through a bilingual handoff.
 
 [Official site](https://iftyazad.com/) · [Voreliqa Technologies](https://voreliqa.com/)

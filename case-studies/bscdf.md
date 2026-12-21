@@ -13,4 +13,4 @@ The public exercise uses a fictional volunteer reference to show consent,
 queueing and follow-up in two languages. Its scope is administrative coordination.
 
 [BSCDF](https://bscdf.org/) · [Project listing](https://voreliqa.com/#work) ·
-[Fictional intake exercise](https://github.com/sickmadgg/bscdf-demo)
+[Fictional intake exercise](https://github.com/iftyazad/bscdf-demo)
